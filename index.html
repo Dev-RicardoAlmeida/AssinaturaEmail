@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Assinatura BB</title>
+  <link rel="icon" type="image/png" href="logo-bb2.png">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- html2canvas para exportar a div -->
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+<body>
+  <div>
+      <!-- FORMULÁRIO -->
+    <div class="fomrulario">
+      <h1>Gerador de Assinatura</h1>
+
+      <form id="form">
+        <input id="nome" placeholder="Digite seu nome completo">
+        <input id="cargo" placeholder="Digite o nome do Cargo">
+        <input id="prefixo" placeholder="Digite o prefixo (ex: 1234-5)">
+        <input value="Banco do Brasil S.A." disabled>
+        <input id="telefone" placeholder="Telefone: (67) 99999-9999">
+        <input id="email" placeholder="email@bb.com.br">
+      </form>
+    </div>
+
+    <!-- PRÉ-VISUALIZAÇÃO -->
+    <div id="assinatura">
+      <img src="logo-bb.png" alt="Banco do Brasil" id="logoBB">
+
+      <div class="dados">
+        <div class="separador"></div>
+        <strong id="pNome">Nome Completo</strong>
+        <span id="pCargo">Cargo | Prefixo</span>
+        <span>Banco do Brasil S.A.</span>
+        <span id="pTel">Telefone</span>
+        <span id="pEmail">E-mail</span>
+      </div>
+    </div>
+    
+</div>
+
+<button type="button" id="baixar">Baixar imagem</button>
+
+<script src="script.js"></script>
+</body>
+</html>

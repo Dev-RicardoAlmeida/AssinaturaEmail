@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f5f6f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.fomrulario {
+  margin: 0;
+}
+
+form {
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+.separador {
+  width: 98%;
+  height: 4px;
+  background-color: yellow;
+  border: none;
+  margin: 6px 0;
+}
+
+
+#assinatura {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: max-content;   /* 👈 mantém tamanho ajustado */
+  max-width: 100%;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #ccc;
+}
+
+#assinatura img {
+  width: 80px;
+}
+
+.dados {
+  display: flex;
+  flex-direction: column;
+  min-width: 320px; /* força cálculo correto */
+}
+
+.dados span,
+.dados strong {
+  display: block;
+  color: #003366;
+}
+
+input.invalido {
+  border: 2px solid #d93025;
+  background: #fff5f5;
+}
+
+button {
+  margin-top: 15px;
+  padding: 1em;
+  font-size: 14px;
+  border: none;
+  background: #003366;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
