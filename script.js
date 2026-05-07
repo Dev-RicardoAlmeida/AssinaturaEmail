@@ -1,6 +1,7 @@
 const campos = {
   nome: document.getElementById("nome"),
   cargo: document.getElementById("cargo"),
+  nomePrefixo: document.getElementById("nomePrefixo"),
   prefixo: document.getElementById("prefixo"),
   telefone: document.getElementById("telefone"),
   email: document.getElementById("email")
@@ -9,6 +10,7 @@ const campos = {
 const preview = {
   nome: document.getElementById("pNome"),
   cargo: document.getElementById("pCargo"),
+  nomePrefixo: document.getElementById("pNomePrefixo"),
   telefone: document.getElementById("pTel"),
   email: document.getElementById("pEmail")
 };
@@ -53,8 +55,11 @@ function atualizar() {
     : "Nome Completo";
 
   preview.cargo.textContent =
-    (campos.cargo.value || "Cargo") +
-    (campos.prefixo.value ? " | Prefixo " + campos.prefixo.value : "");
+    campos.cargo.value || "Cargo";
+
+  preview.nomePrefixo.textContent = 
+    (campos.nomePrefixo.value || "Nome do Prefixo ") + 
+    (campos.prefixo.value ?  " | " + campos.prefixo.value : " | Prefixo" );
 
   preview.telefone.textContent =
     campos.telefone.value || "Telefone";
